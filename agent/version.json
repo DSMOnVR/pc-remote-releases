@@ -1,6 +1,6 @@
 {
-  "build": 6,
-  "date": "2026-11-29T17:35:04Z",
-  "sha256": "fcd1f1e7d04a75998940fe33a93dccbc3d3047a158ccf51904c1b53870bbbe26",
+  "build": 7,
+  "date": "2026-11-29T17:49:15Z",
+  "sha256": "97f7730e68ccf958861c0dc2fcb2af643de5c4d4018d4121e821c323cbdb5645",
   "url": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/agent/agent.zip"
 }
