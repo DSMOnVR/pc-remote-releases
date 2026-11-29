@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.8",
+          "buildVersion": "8",
+          "date": "2026-11-29T17:35:39Z",
+          "localizedDescription": "Alerts: choose instant (ntfy) or PC Remote icon (delayed, no battery)",
+          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.8.ipa",
+          "size": 1796528,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.7",
           "buildVersion": "7",
           "date": "2026-11-29T17:24:56Z",
@@ -54,11 +63,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.2.7",
-      "versionDate": "2026-11-29T17:24:56Z",
-      "versionDescription": "PC Cam (iPhone webcam) and calling the PC, built on iphonecam",
-      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.7.ipa",
-      "size": 1776581
+      "version": "1.2.8",
+      "versionDate": "2026-11-29T17:35:39Z",
+      "versionDescription": "Alerts: choose instant (ntfy) or PC Remote icon (delayed, no battery)",
+      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.8.ipa",
+      "size": 1796528
     }
   ],
   "news": []
