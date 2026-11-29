@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.13",
+          "buildVersion": "13",
+          "date": "2026-11-29T19:44:34Z",
+          "localizedDescription": "File browser: browse, preview, save, open on PC, rename, recycle, upload",
+          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.13.ipa",
+          "size": 2261834,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.12",
           "buildVersion": "12",
           "date": "2026-11-29T19:38:07Z",
@@ -79,22 +88,13 @@
           "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.6.ipa",
           "size": 1738750,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.2.5",
-          "buildVersion": "5",
-          "date": "2026-11-29T16:57:10Z",
-          "localizedDescription": "Remote desktop: live stream, both screens, real mouse pointer; fix Siri note phrase",
-          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.5.ipa",
-          "size": 1654211,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.2.12",
-      "versionDate": "2026-11-29T19:38:07Z",
-      "versionDescription": "Smart alerts: GPU heat, CPU/RAM, low disk, downloads, apps, idle, PC on",
-      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.12.ipa",
-      "size": 2110864
+      "version": "1.2.13",
+      "versionDate": "2026-11-29T19:44:34Z",
+      "versionDescription": "File browser: browse, preview, save, open on PC, rename, recycle, upload",
+      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.13.ipa",
+      "size": 2261834
     }
   ],
   "news": []
