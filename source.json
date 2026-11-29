@@ -1,0 +1,38 @@
+{
+  "name": "PC Remote",
+  "identifier": "com.pcremote.source",
+  "subtitle": "Watch, wake and control your Windows PC.",
+  "description": "Builds of the PC Remote iPhone app.",
+  "iconURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/icon.png",
+  "website": "https://github.com/DSMOnVR/pc-remote-releases",
+  "tintColor": "3987E5",
+  "apps": [
+    {
+      "name": "PC Remote",
+      "bundleIdentifier": "com.pcremote.app",
+      "developerName": "DSMOnVR",
+      "subtitle": "Your PC, in your pocket.",
+      "localizedDescription": "Live stats, remote desktop, Wake-on-LAN, power and media controls, widgets, Siri, file drop and schedules for your Windows PC.",
+      "iconURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/icon.png",
+      "tintColor": "3987E5",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "4",
+          "date": "2026-11-29T16:43:50Z",
+          "localizedDescription": "CI: strip carriage returns from the releases deploy key",
+          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.4.ipa",
+          "size": 1632172,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.2.4",
+      "versionDate": "2026-11-29T16:43:50Z",
+      "versionDescription": "CI: strip carriage returns from the releases deploy key",
+      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.4.ipa",
+      "size": 1632172
+    }
+  ],
+  "news": []
+}
