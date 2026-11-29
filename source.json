@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.12",
+          "buildVersion": "12",
+          "date": "2026-11-29T19:38:07Z",
+          "localizedDescription": "Smart alerts: GPU heat, CPU/RAM, low disk, downloads, apps, idle, PC on",
+          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.12.ipa",
+          "size": 2110864,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.11",
           "buildVersion": "11",
           "date": "2026-11-29T19:31:03Z",
@@ -79,22 +88,13 @@
           "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.5.ipa",
           "size": 1654211,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.2.4",
-          "buildVersion": "4",
-          "date": "2026-11-29T16:43:50Z",
-          "localizedDescription": "CI: strip carriage returns from the releases deploy key",
-          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.4.ipa",
-          "size": 1632172,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.2.11",
-      "versionDate": "2026-11-29T19:31:03Z",
-      "versionDescription": "Stream Deck with OBS control, Now playing, and per-app volume mixer",
-      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.11.ipa",
-      "size": 2017113
+      "version": "1.2.12",
+      "versionDate": "2026-11-29T19:38:07Z",
+      "versionDescription": "Smart alerts: GPU heat, CPU/RAM, low disk, downloads, apps, idle, PC on",
+      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.12.ipa",
+      "size": 2110864
     }
   ],
   "news": []
