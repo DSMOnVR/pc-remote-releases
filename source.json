@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.7",
+          "buildVersion": "7",
+          "date": "2026-11-29T17:24:56Z",
+          "localizedDescription": "PC Cam (iPhone webcam) and calling the PC, built on iphonecam",
+          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.7.ipa",
+          "size": 1776581,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.6",
           "buildVersion": "6",
           "date": "2026-11-29T17:10:50Z",
@@ -45,11 +54,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.2.6",
-      "versionDate": "2026-11-29T17:10:50Z",
-      "versionDescription": "PC -> iPhone: inbox, ntfy lock-screen alerts, Send to iPhone",
-      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.6.ipa",
-      "size": 1738750
+      "version": "1.2.7",
+      "versionDate": "2026-11-29T17:24:56Z",
+      "versionDescription": "PC Cam (iPhone webcam) and calling the PC, built on iphonecam",
+      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.7.ipa",
+      "size": 1776581
     }
   ],
   "news": []
