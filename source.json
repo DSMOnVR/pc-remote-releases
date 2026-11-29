@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.11",
+          "buildVersion": "11",
+          "date": "2026-11-29T19:31:03Z",
+          "localizedDescription": "Stream Deck with OBS control, Now playing, and per-app volume mixer",
+          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.11.ipa",
+          "size": 2017113,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.10",
           "buildVersion": "10",
           "date": "2026-11-29T19:18:26Z",
@@ -81,11 +90,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.2.10",
-      "versionDate": "2026-11-29T19:18:26Z",
-      "versionDescription": "Remote desktop: DXGI capture (dxcam) for ~35-45 fps, GDI fallback",
-      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.10.ipa",
-      "size": 1796570
+      "version": "1.2.11",
+      "versionDate": "2026-11-29T19:31:03Z",
+      "versionDescription": "Stream Deck with OBS control, Now playing, and per-app volume mixer",
+      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.11.ipa",
+      "size": 2017113
     }
   ],
   "news": []
