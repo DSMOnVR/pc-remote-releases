@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.14",
+          "buildVersion": "14",
+          "date": "2026-11-29T19:51:05Z",
+          "localizedDescription": "Gaming HUD: phone as an always-on second screen (FPS, GPU, CPU, ping)",
+          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.14.ipa",
+          "size": 2338308,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.13",
           "buildVersion": "13",
           "date": "2026-11-29T19:44:34Z",
@@ -79,22 +88,13 @@
           "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.7.ipa",
           "size": 1776581,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.2.6",
-          "buildVersion": "6",
-          "date": "2026-11-29T17:10:50Z",
-          "localizedDescription": "PC -> iPhone: inbox, ntfy lock-screen alerts, Send to iPhone",
-          "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.6.ipa",
-          "size": 1738750,
-          "minOSVersion": "17.0"
         }
       ],
-      "version": "1.2.13",
-      "versionDate": "2026-11-29T19:44:34Z",
-      "versionDescription": "File browser: browse, preview, save, open on PC, rename, recycle, upload",
-      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.13.ipa",
-      "size": 2261834
+      "version": "1.2.14",
+      "versionDate": "2026-11-29T19:51:05Z",
+      "versionDescription": "Gaming HUD: phone as an always-on second screen (FPS, GPU, CPU, ping)",
+      "downloadURL": "https://raw.githubusercontent.com/DSMOnVR/pc-remote-releases/main/PCRemote-1.2.14.ipa",
+      "size": 2338308
     }
   ],
   "news": []
